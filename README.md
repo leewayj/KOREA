@@ -23,3 +23,5 @@
   ex. chore: 개발 환경 설정 업데이트
 - style - 코드 포맷 수정
 - test - 테스트 추가 및 수정
+
+https://drive.google.com/drive/folders/1O9iuM6oPPt6e4FjmSw4hlLRU7AP7Xvd8?usp=drive_link
